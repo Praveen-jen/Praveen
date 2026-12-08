@@ -21,11 +21,11 @@
         <form action="newuserregister" method="post">
             <input type="hidden" name="${_csrf.parameterName}" value="${_csrf.token}"/>
             <div class="form-group">
-                <label for="firstName">User Name</label>
-                <input type="text" name="username" id="firstName" required placeholder="Your Username*" required class="form-control form-control-lg">
+                <label for="firstName">USER'S</label>
+                <input type="text" name="UNAME" id="firstName" required placeholder="Your Username*" required class="form-control form-control-lg">
             </div>
             <div class="form-group">
-                <label for="email">Email address</label>
+                <label for="email">MAIL'S</label>
                 <input type="email" class="form-control form-control-lg" required minlength="6" placeholder="Email*" required name="email" id="email"
                        aria-describedby="emailHelp">
                 <small id="emailHelp" class="form-text text-muted">We'll never share your email with
